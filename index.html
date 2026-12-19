@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14161a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Launchpad">
+  <title>Daily Launchpad</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="home">
+    <header>
+      <h1 id="date"></h1>
+    </header>
+
+    <section>
+      <h2>Today</h2>
+      <ul id="blocks" class="blocks"></ul>
+      <p id="no-blocks" class="muted" hidden>Nothing fixed today. Enjoy the space.</p>
+    </section>
+
+    <section>
+      <h2>One Thing</h2>
+      <div class="one-thing">
+        <input id="one-text" type="text" placeholder="The one side-hustle task for today" aria-label="One thing for today">
+        <button id="one-done" class="tap">Done</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Brain Dump</h2>
+      <form id="dump-form">
+        <input id="dump-text" type="text" placeholder="Type a thought, press Enter" aria-label="Brain dump" enterkeyhint="done">
+      </form>
+      <ul id="dump" class="dump"></ul>
+      <button id="dump-clear" class="link" hidden>Clear all</button>
+    </section>
+
+    <footer><button id="open-settings" class="link">⚙️ Settings</button></footer>
+  </main>
+
+  <main id="settings" hidden>
+    <header><h1>Settings</h1></header>
+
+    <section>
+      <h2>Block types</h2>
+      <ul id="types" class="rows"></ul>
+      <form id="type-form" class="row">
+        <input id="type-name" type="text" placeholder="New block type, e.g. Gym" aria-label="New block type">
+        <button class="tap small">Add</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Weekly schedule</h2>
+      <div id="week"></div>
+    </section>
+
+    <footer><button id="close-settings" class="tap">Back</button></footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
